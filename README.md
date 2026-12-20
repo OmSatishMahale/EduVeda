@@ -212,4 +212,4 @@ This project is currently intended for educational and assessment purposes.
 
 ### Admin Dashboard
 ![Admin Dashboard](screenshots/Admin_Dashboard1.png.png)
-![Admin Dashboard](screenshots/Admin_Dashboard2.png.png)
+![Admin Dashboard - Additional View](screenshots/Admin_Dashboard2.png.png)
