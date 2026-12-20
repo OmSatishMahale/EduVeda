@@ -195,3 +195,21 @@ Developed as a full-stack MERN application.
 ## License
 
 This project is currently intended for educational and assessment purposes.
+
+## Application Screenshots
+
+### Login Page
+![Login Page](screenshots/image.png)
+
+### Registration Page
+![Registration Page](screenshots/CreateAccount.png)
+
+### User Dashboard
+![User Dashboard](screenshots/User_Dashboard.png.png)
+
+### Learning Resources
+![Learning Resources](screenshots/Learning_Resource.png.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/Admin_Dashboard1.png.png)
+![Admin Dashboard](screenshots/Admin_Dashboard2.png.png)
